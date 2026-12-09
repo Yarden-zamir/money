@@ -1,6 +1,6 @@
 # kitshn
 
-This repository deploys with [kitshn 2](https://kit.yarden-zamir.com).
+This repository deploys with [kitshn 2](https://kitshn.yarden-zamir.com).
 
 - `kitshn.config.ts` names the app and its deploys: a Compose app on a machine labelled `docker`, open to everyone, because the app has its own GitHub login.
 - `.github/workflows/kitshn.yml` calls `kitshn2-deploy.yml`. It signs in to kitshn with GitHub OIDC, so the repo needs no deploy secrets.
